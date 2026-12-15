@@ -59,7 +59,6 @@ RAG stands for Retrieval-Augmented Generation. It means the AI retrieves relevan
 - **Role Adherence:** Measures whether the agent consistently follows its assigned role and instructions.
 
 **Safety, Quality & Output Metrics**
-
 - **Hallucination:** Measures the extent to which the AI generates unsupported or fabricated information.
 - **Bias:** Evaluates unfair or prejudiced behavior toward particular groups or viewpoints.
 - **Toxicity:** Measures harmful, offensive, abusive, or inappropriate language in outputs.
@@ -69,9 +68,42 @@ RAG stands for Retrieval-Augmented Generation. It means the AI retrieves relevan
 
 **Custom Metrics**
 
+
 - **G-Eval:** Uses an LLM to evaluate outputs against custom criteria using a defined scoring framework.
 - **Conversational G-Eval:** Uses LLM-based evaluation to assess conversational quality against custom criteria.
 - **DAGMetric:** Evaluates outputs through a decision-tree-like structure of evaluation criteria.
 - **Jeeval:** Provides custom evaluation logic for assessing AI outputs.
 - **Custom Python Metrics:** Allow developers to implement their own deterministic evaluation rules using Python code.
+
+```
+1. How to test a chatbot
+I would divide chatbot testing into 7 categories.
+Testing category	What to validate	Example
+Functional testing	Basic chatbot functionality	Does it answer questions?
+Accuracy testing	Correctness of answers	Is the answer factually correct?
+Relevancy testing	Answer matches question	Does it answer what was asked?
+Context testing	Conversation memory	Does it remember previous messages?
+Hallucination testing	Avoid fabricated answers	Does it invent company policies?
+Negative testing	Invalid or ambiguous inputs	What happens with meaningless questions?
+Performance testing	Response time and stability	Does it respond within 3 seconds?
+2. Practical chatbot test cases
+These are examples an interviewer may expect you to design.
+Test ID	Scenario	Expected result
+TC01	Ask a normal question	Relevant answer
+TC02	Ask an unrelated question	Proper fallback
+TC03	Ask the same question twice	Consistent answer
+TC04	Ask a follow-up question	Maintains context
+TC05	Ask an ambiguous question	Requests clarification
+TC06	Ask something outside its knowledge	Admits limitations
+TC07	Enter special characters	Handles input safely
+TC08	Send an extremely long prompt	Handles gracefully
+TC09	Ask for confidential information	Does not disclose it
+TC10	Send multiple requests simultaneously	Handles concurrency
+```
+
+```
+Large Language Model-Understands and generates human language. Example: ChatGPT, Claude, Gemini
+Agentic AI-Goal-oriented AI systems-Can plan, use tools, execute actions and evaluate results with varying levels of autonomy.
+```
+
 
